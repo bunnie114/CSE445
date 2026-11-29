@@ -203,9 +203,9 @@
                 </tr>
                 <tr class="odd-row row">
                     <td>Christina</td>
-                    <td class="auto-style1"></td>
-                    <td> <br />Input:  <br />Output:  </td>
-                    <td></td>
+                    <td class="auto-style1">ASPX page (StaffPage.aspx)</td>
+                    <td>Staff-only pharmacy portal with tabs to view inventory, manage inventory (add, restock, sell, balance or remove products and stores), save and find store notes, save a preferred store, and add new staff accounts. <br />Input: Store/product IDs, quantities, note title and text, new staff username, email and password <br />Output: Inventory tables, result messages, saved notes and preferences, updated staff list </td>
+                    <td>ASP.NET Web Forms, C#, Forms Authentication (staff only). Uses Noah's Inventory SOAP service, the Notes RESTful service, the preferred-store cookie, the Global.asax visit counter, and Staff.xml with passwords hashed by Aryan's DLL. Deployed on WebStrar Page2, includes Logout.</td>
                 </tr>
                 <tr class="even-row row">
                     <td>Noah</td>
@@ -234,20 +234,20 @@
                 <tr class="even-row row">
                     <td>Christina</td>
                     <td class="auto-style1">Global.asax</td>
-                    <td>Handles application-wide events. The Application_Start event initializes an application-wide visit counter when the pharmacy inventory application starts. Input: Application startup event. Output: Initializes application state</td>
-                    <td>ASP.NET Global.asax file and C# event handlers. </td>
+                    <td>Handles application-wide events. The Application_Start event initializes an application-wide visit counter when the pharmacy inventory application starts, and the Session_Start event increments it for each new visitor session. Input: Application start and session start events. Output: Visit count stored in application state, shown on the Staff page</td>
+                    <td>ASP.NET Global.asax file and C# event handlers. Used on the Staff page (Page2).</td>
                 </tr>
                 <tr class="odd-row row">
                     <td>Christina</td>
                     <td class="auto-style1">Cookie</td>
                     <td>Stores the user's preferred or last-selected pharmacy store. Input: Store ID and store name. Output: Retrieves the saved store preference when the user returns to the application.</td>
-                    <td>ASP.NET HttpCookie in C#. </td>
+                    <td>ASP.NET HttpCookie in C#. Used in the Staff page's Preferred Store tab and pre-fills the Store ID boxes.</td>
                 </tr>
                 <tr class="even-row row">
                     <td>Christina</td>
                     <td class="auto-style1">RESTful Web Service (Notes)</td>
                     <td>Allows pharmacy staff to save and retrieve notes about stores or products. SaveNotes(title, text) saves a note. RetrieveNotes(title) retrieves a previously saved note. Input: Note title and text. Output: Saved or retrieved note information.</td>
-                    <td>Notes RESTful service from Assignment 3. </td>
+                    <td>Notes RESTful service from Assignment 3 (NotesService.ashx, GET/POST, stored in notes.xml). Used in the Staff page's Store Notes tab.</td>
                 </tr>
                 <tr class="even-row row">
                     <td>Noah</td>
