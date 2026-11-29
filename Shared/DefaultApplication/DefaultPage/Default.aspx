@@ -159,20 +159,23 @@
 
         <div class="section">
             <h1 class="title">TA Test Guide and Credentials</h1>
-            <h3>This is a placeholder for now. None of the info in this section is used in assignment 5.</h3>
             <hr />
             <div class="inner-section">
                 <h3>Member Account:</h3>
                 <p>Username: <span class="text">member1</span> &nbsp;&nbsp;&nbsp; Password: <span class="text">Member@123</span></p>
-                <p>Test</p>
+                <p>Go to Member.aspx page after logging in. Cannot access without authentication or authorization.</p>
                 <br />
                 <h3>Staff Account:</h3>
                 <p>Username: <span class="text">staff1</span> &nbsp;&nbsp;&nbsp; Password: <span class="text">Staff@123</span></p>
-                <p>Test</p>
+                <p>Go to Staff.aspx page after logging in. Cannot access without authentication or authorization.</p>
                 <br />
                 <h3>Member-Registration Test:</h3>
+                <p>Go to register page and create a new account. Accounts must have a unique username and email or else the account won't be allowed.</p>
                 <br />
                 <h3>Access Control Test:</h3>
+                <p>Navigate to /Page1/Member.aspx or /Page2/Staff.aspx -> redirected to login page.</p>
+                <p>Login as staff1, navigate to /Page1/Member.aspx -> redirected to default page.</p>
+                <p>Login as staff1, navigate to /Page2/Staff.aspx -> redirected to staff page.</p>
             </div>
         </div>
 
@@ -195,8 +198,8 @@
                 <tr class="even-row row">
                     <td>Aryan</td>
                     <td class="auto-style1"></td>
-                    <td> <br />Input:  <br />Output:  </td>
-                    <td></td>
+                    <td>Provides a secure member dashboard for downloading and filtering website content. Displays the username and provides account management and logout options. <br />Input: Website URL or text (string) <br />Output: Downloaded HTML, filtered text, or status message </td>
+                    <td>Implemented using ASP.NET Web forms, C#, Forms Authentication, WCF WebDownloading, and RESTful WordFilter. Deployed on WebStrar Page1, Includes Change Password and Logout navigation.</td>
                 </tr>
                 <tr class="odd-row row">
                     <td>Christina</td>

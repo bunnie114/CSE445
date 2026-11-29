@@ -133,7 +133,7 @@
 
                 <br />
 
-                <p class="link"><a id="LoginLink" runat="server">Back to Login</a></p>
+                <p class="link"><a id="LoginLink" runat="server">Go Back</a></p>
             </div>
         </div>
     </form>
