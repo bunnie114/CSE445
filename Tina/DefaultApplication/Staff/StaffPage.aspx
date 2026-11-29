@@ -429,8 +429,8 @@
                 <div class="grid">
                     <div class="card">
                         <h3>Add a New Staff Member</h3>
-                        <p class="hint">Username: 3&ndash;30 letters, numbers, <code>.</code> <code>_</code> or <code>-</code>.
-                           Password: at least 8 characters with an uppercase letter, a lowercase letter, a number and a special character.</p>
+                        <p class="hint">Username: 2&ndash;30 letters, numbers, <code>.</code> <code>_</code> or <code>-</code>.
+                           Password: at least 7 characters with an uppercase letter, a lowercase letter, a number and a special character.</p>
                         <label for="txtNewUsername">Username</label>
                         <asp:TextBox ID="txtNewUsername" runat="server" CssClass="input-box" MaxLength="30" />
                         <label for="txtNewEmail">Email</label>

@@ -23,9 +23,9 @@ namespace Staff.Components
         // Only one thread may read-modify-write the XML file at a time.
         private static readonly object FileLock = new object();
 
-        // Username: 3-30 letters, digits, '.', '_' or '-'. The '|' character is not allowed
+        // Username: 2-30 letters (2 so the required "TA" account fits), digits, '.', '_' or '-'. The '|' character is not allowed
         // because the login identity is stored as "username|Staff".
-        private static readonly Regex UsernamePattern = new Regex(@"^[A-Za-z0-9._-]{3,30}$");
+        private static readonly Regex UsernamePattern = new Regex(@"^[A-Za-z0-9._-]{2,30}$");
         private static readonly Regex EmailPattern = new Regex(@"^[^@\s]+@[^@\s]+\.[^@\s]+$");
 
         /// <summary>A staff account as shown on the page (never includes the password hash).</summary>
@@ -79,13 +79,13 @@ namespace Staff.Components
         }
 
         /// <summary>
-        /// Checks the password rules: 8+ characters with an uppercase letter,
+        /// Checks the password rules: 7+ characters (7 so the required TA password "Cse445!" fits) with an uppercase letter,
         /// a lowercase letter, a digit and a special character.
         /// </summary>
         public static bool IsStrongPassword(string password)
         {
             return password != null
-                && password.Length >= 8
+                && password.Length >= 7
                 && password.Any(char.IsUpper)
                 && password.Any(char.IsLower)
                 && password.Any(char.IsDigit)
@@ -108,7 +108,7 @@ namespace Staff.Components
                 throw new ArgumentException("Please fill in all fields.");
 
             if (!UsernamePattern.IsMatch(username))
-                throw new ArgumentException("Username must be 3-30 characters using only letters, numbers, '.', '_' or '-'.");
+                throw new ArgumentException("Username must be 2-30 characters using only letters, numbers, '.', '_' or '-'.");
 
             if (email.Length > 100 || !EmailPattern.IsMatch(email))
                 throw new ArgumentException("Please enter a valid email address.");
@@ -117,7 +117,7 @@ namespace Staff.Components
                 throw new ArgumentException("Passwords do not match.");
 
             if (!IsStrongPassword(password))
-                throw new ArgumentException("Password must be at least 8 characters and include an uppercase letter, a lowercase letter, a number and a special character.");
+                throw new ArgumentException("Password must be at least 7 characters and include an uppercase letter, a lowercase letter, a number and a special character.");
 
             string path = GetStaffXmlPath();
             if (path == null)
