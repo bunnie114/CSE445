@@ -199,11 +199,11 @@
                     <td>Team</td>
                     <td class="auto-style1">ASPX page (Default.aspx)</td>
                     <td>Public home page. Introduces the application, lists all components, provides TA test credentials and test cases.</td>
-                    <td>ASP.NET Web Forms, C# code-bhind. Entry point for the application.</td>
+                    <td>ASP.NET Web Forms, C# code-behind. Entry point for the application.</td>
                 </tr>
                 <tr class="even-row row">
                     <td>Aryan</td>
-                    <td class="auto-style1"></td>
+                    <td class="auto-style1">ASPX page (MemberPage.aspx)</td>
                     <td>Provides a secure member dashboard for downloading and filtering website content. Displays the username and provides account management and logout options. <br />Input: Website URL or text (string) <br />Output: Downloaded HTML, filtered text, or status message </td>
                     <td>Implemented using ASP.NET Web forms, C#, Forms Authentication, WCF WebDownloading, and RESTful WordFilter. Deployed on WebStrar Page1, Includes Change Password and Logout navigation.</td>
                 </tr>
