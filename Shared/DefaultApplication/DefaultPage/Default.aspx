@@ -163,25 +163,31 @@
             <div class="inner-section">
                 <h3>Member Account:</h3>
                 <p>Username: <span class="text">member1</span> &nbsp;&nbsp;&nbsp; Password: <span class="text">Member@123</span></p>
-                <p>Go to Member.aspx page after logging in. Cannot access without authentication or authorization.</p>
+                <p>Go to MemberPage.aspx page after logging in. Cannot access without authentication or authorization.</p>
                 <br />
                 <h3>Staff Account:</h3>
+                <p>Username: <span class="text">TA</span> &nbsp;&nbsp;&nbsp; Password: <span class="text">Cse445!</span></p>
                 <p>Username: <span class="text">staff1</span> &nbsp;&nbsp;&nbsp; Password: <span class="text">Staff@123</span></p>
-                <p>Go to Staff.aspx page after logging in. Cannot access without authentication or authorization.</p>
+                <p>Go to StaffPage.aspx page after logging in. Cannot access without authentication or authorization.</p>
                 <br />
                 <h3>Member-Registration Test:</h3>
                 <p>Go to register page and create a new account. Accounts must have a unique username and email or else the account won't be allowed.</p>
                 <br />
                 <h3>Access Control Test:</h3>
-                <p>Navigate to /Page1/Member.aspx or /Page2/Staff.aspx -> redirected to login page.</p>
-                <p>Login as staff1, navigate to /Page1/Member.aspx -> redirected to default page.</p>
-                <p>Login as staff1, navigate to /Page2/Staff.aspx -> redirected to staff page.</p>
+                <p>Navigate to /Page1/MemberPage.aspx or /Page2/StaffPage.aspx -> redirected to login page.</p>
+                <p>Login as staff1, navigate to /Page1/MemberPage.aspx -> redirected to default page.</p>
+                <p>Login as staff1, navigate to /Page2/StaffPage.aspx -> redirected to staff page.</p>
             </div>
         </div>
 
         <div class="section">
             <h1 class="title">Application and Components Summary Table</h1>
             <hr />
+            <%-- Required by the assignment: contribution percentages and the deployment URL above the table. --%>
+            <div class="inner-section">
+                <p>Percentage of overall contribution: Aryan: 33%, Christina: 33%, Noah: 33%</p>
+                <p>Deployment URL: <a href="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website59/Page0/Default.aspx">http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website59/Page0/Default.aspx</a></p>
+            </div>
             <table>
                 <tr class="top-row">
                     <td>Provider</td>
