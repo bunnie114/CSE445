@@ -88,6 +88,10 @@
             font-size: 20px;
         }
 
+        .register-link{
+            font-size: 18px;
+        }
+
         .check {
             width: 90%;
             margin: 5px 5px 10px 5px;
@@ -145,7 +149,7 @@
 
                 <br />
 
-                <p class="link">Don't have an account? &nbsp;&nbsp; <a id="RegisterLink" runat="server">Register as a Member</a></p>
+                <p class="link register-link">Don't have an account? &nbsp;&nbsp; <a id="RegisterLink" runat="server">Register as a Member</a></p>
                 <p class="link"><a id="ChangePasswordLink" runat="server">Change Password</a></p>
             </div>
         </div>
